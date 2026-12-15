@@ -13,13 +13,15 @@ using str = string;
 
 // Algorithms
 bool isPrime(ll n) {
+    if (n == 1) return false;
+    
     for (ll i = 2; i <= sqrt(n); i++) {
         if (n%i == 0) return false;
     }
     return true;
 }
 
-int intPow(ll x, ll y) {
+ll intPow(ll x, ll y) {
     ll result = 1;
     for (int i = 0; i < y; i++) result *= x;
     return result;
@@ -28,4 +30,5 @@ int intPow(ll x, ll y) {
 
 int main() {
     cin.tie(0);
+    ios::sync_with_stdio(false);
 }
